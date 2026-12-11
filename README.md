@@ -5,7 +5,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yashaswinidinesh/Assignment-5---demonstrate-RSI-various-methods-with-an-interesting-problem-of-your-choice/blob/main/RSI_Assignment5_Demo.ipynb)
 
-🎥 **YouTube link:** _[paste your single walkthrough video link here]_ — one combined
+🎥 **Video:** [Watch the demo](https://drive.google.com/file/d/16gqtaf4DJhpfpu25blDiUH0zDeBNXInC/view?usp=share_link) — one combined
 recording walking through Parts 1–4 in order from the Colab notebook above.
 
 ---
